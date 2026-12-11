@@ -11,5 +11,8 @@
       "source": "/(.*)",
       "destination": "/api/index"
     }
+  ],
+  "regions": [
+    "fra1"
   ]
 }
